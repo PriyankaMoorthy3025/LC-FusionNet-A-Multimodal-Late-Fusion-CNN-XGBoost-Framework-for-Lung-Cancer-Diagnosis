@@ -1,0 +1,3 @@
+sender.env
+__pycache__/
+*.pyc
